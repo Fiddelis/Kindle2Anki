@@ -6,19 +6,19 @@ export function FiddelisCredit({ className = '' }: { className?: string }) {
         href="https://fiddelis.dev"
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-block shrink-0 transition-transform duration-200 hover:-translate-y-px"
+        className="inline-flex min-h-8 shrink-0 items-center gap-1.5 text-xs leading-none font-medium whitespace-nowrap text-muted-foreground underline-offset-4 hover:text-foreground hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
       >
-        {/* Pre-rendered pixel-snapped sticker; 1x/2x/3x keep the pixel logo crisp. */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/by-fiddelis-sticker@1x.png"
-          srcSet="/by-fiddelis-sticker@1x.png 1x, /by-fiddelis-sticker@2x.png 2x, /by-fiddelis-sticker@3x.png 3x"
-          width={133}
-          height={36}
-          alt="by Fiddelis"
-          className="block h-[36px] w-[133px] max-w-none"
-          draggable={false}
-        />
+        <svg
+          aria-hidden="true"
+          className="size-4 shrink-0"
+          viewBox="0 0 100 100"
+          fill="currentColor"
+        >
+          <path d="M7 29 74 2v22L34 41v57L7 81z" />
+          <path d="m43 56 22-9 18 9v18l-18-9-22 9z" />
+          <path d="m74 2 20 12v21L74 24z" opacity=".58" />
+        </svg>
+        <span>by Fiddelis</span>
       </a>
     </div>
   );

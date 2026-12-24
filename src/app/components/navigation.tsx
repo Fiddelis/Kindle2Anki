@@ -30,12 +30,6 @@ export function Navigation() {
 
           <NavigationMenuItem>
             <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-              <Link href="/contact">Contact</Link>
-            </NavigationMenuLink>
-          </NavigationMenuItem>
-
-          <NavigationMenuItem>
-            <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
               <Link href="https://github.com/Fiddelis/Kindle2Anki" target="_blank">
                 <svg
                   role="img"
